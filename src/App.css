@@ -1,0 +1,10 @@
+@import 'tailwindcss';
+
+.no-x-scroll::-webkit-scrollbar {
+  display: none !important;
+}
+
+.no-x-scroll {
+  scrollbar-width: none !important;
+  overflow: scroll hidden !important;
+}
